@@ -1,16 +1,16 @@
 {
-  "version": "1.0.0",
-  "build": 1,
-  "notes": "Première version de FIXPRO.",
+  "version": "1.1.0",
+  "build": 2,
+  "notes": "Dépôt en étapes (Client, Appareil, Pannes, Retrait, Valider), catalogue de marques et modèles, pannes multiples, mises à jour installées automatiquement.",
   "obligatoire": false,
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/omzakrevo/etikpro-licences/main/fixpro/maj/FIXPRO-1.0.0-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/omzakrevo/etikpro-licences/main/fixpro/maj/FIXPRO-1.0.0-armeabi-v7a.apk",
-    "universel": "https://raw.githubusercontent.com/omzakrevo/etikpro-licences/main/fixpro/maj/FIXPRO-1.0.0-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/omzakrevo/etikpro-licences/main/fixpro/maj/FIXPRO-1.1.0-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/omzakrevo/etikpro-licences/main/fixpro/maj/FIXPRO-1.1.0-armeabi-v7a.apk",
+    "universel": "https://raw.githubusercontent.com/omzakrevo/etikpro-licences/main/fixpro/maj/FIXPRO-1.1.0-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "9e463078e593a83ebc11660bbff8b22f90844733c80d71cb9c92cec24aabaab4",
-    "armeabi-v7a": "71bf325fdcad508580694a705b581ccf52dd8a418a275956b23118d3cff366e1",
-    "universel": "71bf325fdcad508580694a705b581ccf52dd8a418a275956b23118d3cff366e1"
+    "arm64-v8a": "6eec599a947e6a530555f9e0eccbdd09ab79b83b08be7e26045bf0b39c854973",
+    "armeabi-v7a": "4f7a5d97b56cfec95f323944fed1c8b693a664e54ae6c8abc28e50a3c3ed6269",
+    "universel": "4f7a5d97b56cfec95f323944fed1c8b693a664e54ae6c8abc28e50a3c3ed6269"
   }
 }
