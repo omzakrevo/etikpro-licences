@@ -1,0 +1,16 @@
+{
+  "version": "1.4.1",
+  "build": 7,
+  "notes": "Nouveautés : 10 modèles d'étiquettes avec logo, mises à jour automatiques.",
+  "obligatoire": false,
+  "apk": {
+    "arm64-v8a": "https://raw.githubusercontent.com/omzakrevo/etikpro-licences/main/maj/ETIKPRO-1.4.1-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/omzakrevo/etikpro-licences/main/maj/ETIKPRO-1.4.1-armeabi-v7a.apk",
+    "universel": "https://raw.githubusercontent.com/omzakrevo/etikpro-licences/main/maj/ETIKPRO-1.4.1-armeabi-v7a.apk"
+  },
+  "sha256": {
+    "arm64-v8a": "ca970b5f6f08ea61ba037abc18408804b9e77e190f7f24af9c28aba538741447",
+    "armeabi-v7a": "03ff5811f67ef2ae49212cd2d9b3e6ff8001bbfdcfd8bb02ae18b569bc7f88b0",
+    "universel": "03ff5811f67ef2ae49212cd2d9b3e6ff8001bbfdcfd8bb02ae18b569bc7f88b0"
+  }
+}
