@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "build": 1,
+  "notes": "Première version de FIXPRO.",
+  "obligatoire": false,
+  "apk": {
+    "arm64-v8a": "https://raw.githubusercontent.com/omzakrevo/etikpro-licences/main/fixpro/maj/FIXPRO-1.0.0-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/omzakrevo/etikpro-licences/main/fixpro/maj/FIXPRO-1.0.0-armeabi-v7a.apk",
+    "universel": "https://raw.githubusercontent.com/omzakrevo/etikpro-licences/main/fixpro/maj/FIXPRO-1.0.0-armeabi-v7a.apk"
+  },
+  "sha256": {
+    "arm64-v8a": "9e463078e593a83ebc11660bbff8b22f90844733c80d71cb9c92cec24aabaab4",
+    "armeabi-v7a": "71bf325fdcad508580694a705b581ccf52dd8a418a275956b23118d3cff366e1",
+    "universel": "71bf325fdcad508580694a705b581ccf52dd8a418a275956b23118d3cff366e1"
+  }
+}

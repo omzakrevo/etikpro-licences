@@ -1,0 +1,16 @@
+{
+  "app": "FIXPRO",
+  "licences": [
+    {
+      "hash": "3f37b1f8f651b0ba1a3df5c3b1e45347dfea75147341a43c1232a2a074cfa626",
+      "entreprise": "Licence de test",
+      "expire": "2027-01-14",
+      "plan": "complet",
+      "modules": [],
+      "actif": true,
+      "appareils": [],
+      "creeLe": "2026-12-14"
+    }
+  ],
+  "misAJour": "2026-12-14"
+}
