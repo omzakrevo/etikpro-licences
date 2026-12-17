@@ -10,7 +10,19 @@
       "actif": true,
       "appareils": [],
       "creeLe": "2026-12-14"
+    },
+    {
+      "hash": "cd95c6247913d6fb5b636a5b1540cd9a3538af780be681a4d8b663f70d912ee2",
+      "entreprise": "Client appareil 342BCBF6",
+      "expire": "2027-12-17",
+      "plan": "complet",
+      "modules": [],
+      "actif": true,
+      "appareils": [
+        "342BCBF6"
+      ],
+      "creeLe": "2026-12-17"
     }
   ],
-  "misAJour": "2026-12-14"
+  "misAJour": "2026-12-17"
 }
